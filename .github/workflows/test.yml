@@ -19,6 +19,7 @@ jobs:
           if [ "$RUNNER_OS" = "Linux" ]; then
             eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
           fi
-          brew install --formula ./Formula/kamui.rb
+          brew tap Sakshamcozykun/kamui https://github.com/Sakshamcozykun/homebrew-kamui
+          brew install --formula Sakshamcozykun/kamui/kamui
           KAMUI_NO_UPDATE=1 kamui --help | head -n 2
-          brew test kamui
+          brew test Sakshamcozykun/kamui/kamui
