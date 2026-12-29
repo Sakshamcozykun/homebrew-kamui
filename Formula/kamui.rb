@@ -1,30 +1,30 @@
 class Kamui < Formula
   desc "Movies, anime, manga, music and books from your terminal"
   homepage "https://github.com/Sakshamcozykun/Kamui"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.4.0/kamui-darwin-arm64.tar.gz"
-      sha256 "2d41a5c03da0cf226df352693446e1016dd6bdfc6cc3f12940b4cbd5b7c70e7f"
+      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.5.0/kamui-darwin-arm64.tar.gz"
+      sha256 "13f7746a976218647dfd42624df42b72ea1b7beaae29311f462a8ab6a537af6f"
     end
 
     on_intel do
-      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.4.0/kamui-darwin-amd64.tar.gz"
-      sha256 "720e15cb6966e672f75b201f9fd0e3bfd6d6614b0a11b922f62836b967735db4"
+      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.5.0/kamui-darwin-amd64.tar.gz"
+      sha256 "b0896a84be9b1f22026ff767087a598efe0e6584b2de987afd3a330dfbf280a4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.4.0/kamui-linux-arm64.tar.gz"
-      sha256 "14870e92333f7f48644cff807bbcc3809fbbeb6ed3c94e53d1c71cffa9681f1a"
+      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.5.0/kamui-linux-arm64.tar.gz"
+      sha256 "392b3f59361ca700747cd21db27bb601684c0abbb4c94fe25159550e9f2f08ea"
     end
 
     on_intel do
-      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.4.0/kamui-linux-amd64.tar.gz"
-      sha256 "0d71b0a5fb9c7a26c35831c0fd6eea91daf8294dc9c30335daa9b00aa11e8c2d"
+      url "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.5.0/kamui-linux-amd64.tar.gz"
+      sha256 "d2a085ef782cfa43baa9212565b2e46de77cc5eaa968a4f1de803011236d849b"
     end
   end
 
